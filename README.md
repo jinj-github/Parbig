@@ -5,6 +5,7 @@ PARBiG(www.parbig.com) is a primer design tool for the cloning and reconstructio
 
 ## Environment Requirements
 - Python 3.10
+- BLAST 2.17.0
 ## Install Dependencies
 `pip install -r requirements.txt`
 ## Run the Website
